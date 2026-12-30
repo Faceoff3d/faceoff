@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "bob02",
+ "name": "Bob 02",
+ "kind": "scalp",
+ "tags": {
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "bob",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+  "author": "MakeHuman project",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_file": "bob02.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 1653,
+  "triangles": 2248
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.6211,
+   0.5917,
+   0.5333
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    788,
+    298,
+    92
+   ],
+   "texture_px": 512,
+   "silhouette": 0.9204
+  },
+  "game": {
+   "tris": [
+    2248,
+    892,
+    230
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  },
+  "high": {
+   "tris": [
+    2248,
+    892,
+    470
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

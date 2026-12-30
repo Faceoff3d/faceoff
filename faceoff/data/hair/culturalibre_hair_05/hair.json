@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "culturalibre_hair_05",
+ "name": "Short layered",
+ "kind": "scalp",
+ "tags": {
+  "gender": "men",
+  "length": "short",
+  "texture": "wavy",
+  "form": "none",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/hair01.html",
+  "author": "culturalibre",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_file": "culturalibre_hair_05.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 2604,
+  "triangles": 4948
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.2491,
+   0.166,
+   0.043
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    792,
+    298,
+    96
+   ],
+   "texture_px": 512,
+   "silhouette": 0.8051
+  },
+  "game": {
+   "tris": [
+    2979,
+    1188,
+    242
+   ],
+   "texture_px": 1024,
+   "silhouette": 0.9917
+  },
+  "high": {
+   "tris": [
+    4948,
+    1978,
+    338
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

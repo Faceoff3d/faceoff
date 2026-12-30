@@ -1,0 +1,83 @@
+FACE-OFF: GEMINI PROMPT FOR ALL THE ANGLES
+==========================================
+
+HOW TO USE (you)
+1. Open Gemini and start a NEW chat.
+2. Attach every good picture you have of ONE person or character (real photos, or your drawings of a made-up one).
+3. Copy everything between the two "=====" lines below, paste it, and send.
+4. Gemini makes picture 1. Check it, then type:  next
+   Repeat until it says it has finished. One picture per message gives far better pictures than asking for all at once.
+5. Download each picture at full size and save it under the name Gemini gives (for example face_front.png),
+   all in one folder.
+6. If a picture is wrong, send one of the FIX-UP LINES at the bottom instead of "next".
+
+You only need the angles you do NOT already have as a real photo. To skip one, type:  skip
+A real photo always beats a generated one.
+
+
+=====================================================================
+I am building an accurate 3D head of the person (or character) in the attached pictures. I need reference pictures
+of that SAME individual from several camera angles. The pictures will be measured by software, so accuracy and
+consistency matter more than beauty.
+
+FIRST, before any picture, study the attached images and write an "identity sheet" of 8 to 12 short lines: apparent
+age, head and face shape, skin tone, hairline and hair, eyebrows, eye shape and colour, nose, mouth and lips, jaw and
+chin, ears, facial hair, and every mole, scar, freckle pattern or asymmetry, saying which of THEIR sides it is on.
+Use that sheet for every picture. Then immediately make picture 1.
+
+RULES FOR EVERY PICTURE
+- Exactly the same individual. Do not beautify, slim, smooth, make younger or older, or make the face more symmetrical.
+- One picture per reply, one head per picture. No grid, collage, split screen, turnaround sheet, text or watermark.
+- Photorealistic studio head-and-shoulders picture. If the attached pictures are drawings or game art, keep their art
+  style and design exactly instead.
+- Soft, even, shadowless light, like an overcast day. No rim light, no coloured light, no dramatic shadows.
+- Long telephoto lens look, no wide-angle distortion. Camera at eye height and level.
+- Neutral relaxed expression, mouth closed, eyes open and looking the way the head faces.
+- Square picture, as large as you can make it. The whole head, the hair, the neck and the tops of the shoulders are
+  inside the frame. The face (hairline to chin) fills about half of the picture height, centred.
+- One flat plain background colour, as named for each picture.
+- Hair exactly as in the attached pictures, kept off the forehead and ears where the style allows.
+- No glasses, hat, hood, jewellery or headphones. Plain black crew-neck top.
+- Same hair, skin colour, lighting and framing in all pictures.
+- Never mirror the face to make the other side: scars, moles and parting stay on the correct side.
+
+PICTURES, IN THIS ORDER
+1. face_front.png: looking straight into the camera, head perfectly upright, both ears equally visible.
+   Background flat mid-grey (#858585).
+2. face_three_quarter_left.png: head turned 45 degrees to look towards the LEFT edge of the picture (we see more of
+   the right side of their face). Background flat mid-grey (#858585).
+3. face_three_quarter_right.png: head turned 45 degrees to look towards the RIGHT edge of the picture (we see more
+   of the left side of their face). Background flat mid-grey (#858585).
+4. face_side_left.png: exact 90 degree profile, nose pointing to the LEFT edge of the picture, only one eye visible.
+   Background flat blue-grey (#767F89).
+5. face_side_right.png: exact 90 degree profile, nose pointing to the RIGHT edge of the picture, only one eye visible.
+   Background flat blue-grey (#767F89).
+6. face_back.png: seen from directly behind, head level, showing the back of the head, the hair and both ears.
+   Background flat mid-grey (#858585).
+7. face_chin_up.png: facing the camera, chin raised 20 degrees, showing under the jaw and nose.
+   Background flat mid-grey (#858585).
+8. face_chin_down.png: facing the camera, chin lowered 20 degrees, showing the top of the head and hairline.
+   Background flat mid-grey (#858585).
+
+After each picture, write only: the file name, "picture N of 8", and "type next". When I type "next", make the
+following one. When I type "skip", leave that one out and make the one after it. Before making each picture, compare
+against my ORIGINAL attachments, not only against your own earlier pictures.
+=====================================================================
+
+
+FIX-UP LINES (send one instead of "next")
+
+  That is not the same person. Look at my original attachments and your identity sheet again, and redo this picture.
+  Same picture, but turn the head to an exact side profile: only one eye visible.
+  Same picture, but the nose must point to the OTHER edge of the picture.
+  Same picture, but close the mouth and relax the face completely.
+  Same picture, but light the face evenly from the front with no shadows.
+  Same picture, but use one flat background colour with no gradient.
+  Same picture, but move the camera back so the whole head and neck are inside the frame.
+  Give me that as one single picture, not a grid or several views.
+
+
+OPTIONAL: full body (only as your own reference; Face-Off builds heads and does not fit a body to pictures)
+
+  Full-body view of the same individual in a T-pose, arms straight out, palms down, plain black clothes, even light,
+  plain light-grey background, whole body visible. Make three separate pictures, one per reply: front, left side, back.

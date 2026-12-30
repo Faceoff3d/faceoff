@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "culturalibre_hair_18",
+ "name": "Bob with fringe",
+ "kind": "scalp",
+ "tags": {
+  "gender": "women",
+  "length": "medium",
+  "texture": "straight",
+  "form": "bob",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/hair03.html",
+  "author": "culturalibre",
+  "licence": "CC-BY",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "original_file": "culturalibre_hair_18.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 4072,
+  "triangles": 7992
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.5505,
+   0.388,
+   0.3623
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    799,
+    293,
+    92
+   ],
+   "texture_px": 512,
+   "silhouette": 0.6058
+  },
+  "game": {
+   "tris": [
+    3000,
+    1196,
+    206
+   ],
+   "texture_px": 1024,
+   "silhouette": 0.9157
+  },
+  "high": {
+   "tris": [
+    7992,
+    3146,
+    446
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

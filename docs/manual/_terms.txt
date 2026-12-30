@@ -1,0 +1,45 @@
+# Bold phrases the manual may use that are not labels in Face-Off's code (tools/docs_check.py).
+# Blender's own names:
+Shift Q
+A
+Edit
+Install from Disk
+Allow Online Access
+Get Extensions
+Uninstall
+Ctrl+Z
+Esc
+Enter
+Delete
+# Labels of the preferences and presets wiring that is written but not yet in the panels (docs/manual/preferences.md):
+Open
+Export settings and presets
+Import
+Manual
+Credits and licences
+Reset All
+Reset
+# Blender's repository menu, and a label the panel builds from numbers (Source photos: 3 of 6):
+Add Local Repository
+Update available
+Source photos
+# ARKit shape names:
+jawOpen
+mouthSmile
+# Starting-shape sliders (their labels come from faceoff/models/start_targets.json, not from the code):
+Age
+Weight
+Muscle
+Proportions
+# Words used as plain emphasis:
+Note
+Important
+Tip
+Draft
+Not tested
+# Unreal Engine's own names (MetaHuman export):
+MetaHuman Creator Core Data
+MetaHuman Creator
+Python Editor Script Plugin
+Execute Python Script
+Texture Position Offset

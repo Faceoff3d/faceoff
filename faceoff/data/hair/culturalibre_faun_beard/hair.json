@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "culturalibre_faun_beard",
+ "name": "Faun beard",
+ "kind": "beard",
+ "tags": {
+  "gender": "men",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/bodyparts05.html",
+  "author": "culturalibre",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_file": "culturalibre_faun_beard.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 5218,
+  "triangles": 10432
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.1849,
+   0.0334,
+   0.0
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 20,
+ "follows_expressions": true,
+ "lods": {
+  "ps2": {
+   "tris": [
+    480,
+    174,
+    68
+   ],
+   "texture_px": 512,
+   "silhouette": 0.6649
+  },
+  "game": {
+   "tris": [
+    1794,
+    718,
+    154
+   ],
+   "texture_px": 1024,
+   "silhouette": 0.929
+  },
+  "high": {
+   "tris": [
+    10432,
+    3578,
+    154
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

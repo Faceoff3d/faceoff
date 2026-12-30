@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "culturalibre_dal_moustache",
+ "name": "Dali moustache",
+ "kind": "moustache",
+ "tags": {
+  "gender": "men",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/bodyparts06.html",
+  "author": "culturalibre",
+  "licence": "CC-BY",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "original_file": "culturalibre_dal_moustache.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 872,
+  "triangles": 1672
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 20,
+ "follows_expressions": true,
+ "lods": {
+  "ps2": {
+   "tris": [
+    110,
+    42,
+    8
+   ],
+   "texture_px": 512,
+   "silhouette": 0.494
+  },
+  "game": {
+   "tris": [
+    432,
+    178,
+    20
+   ],
+   "texture_px": 1024,
+   "silhouette": 0.8433
+  },
+  "high": {
+   "tris": [
+    1672,
+    662,
+    20
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

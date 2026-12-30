@@ -1,0 +1,920 @@
+{
+ "afro01": {
+  "name": "Afro",
+  "gender": "any",
+  "length": "short",
+  "texture": "coily",
+  "form": "afro"
+ },
+ "bob01": {
+  "name": "Bob 01",
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "bob"
+ },
+ "bob02": {
+  "name": "Bob 02",
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "bob"
+ },
+ "braid01": {
+  "name": "Braid",
+  "gender": "women",
+  "length": "long",
+  "texture": "straight",
+  "form": "braids"
+ },
+ "long01": {
+  "name": "Long 01",
+  "gender": "women",
+  "length": "long",
+  "texture": "straight",
+  "form": "none"
+ },
+ "ponytail01": {
+  "name": "Ponytail",
+  "gender": "any",
+  "length": "long",
+  "texture": "straight",
+  "form": "ponytail",
+  "words": [
+   "ponytail"
+  ]
+ },
+ "short01": {
+  "name": "Short 01",
+  "gender": "men",
+  "length": "short",
+  "texture": "wavy",
+  "form": "none"
+ },
+ "short02": {
+  "name": "Short 02",
+  "gender": "men",
+  "length": "short",
+  "texture": "wavy",
+  "form": "none"
+ },
+ "short03": {
+  "name": "Short 03",
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "none",
+  "words": [
+   "pixie"
+  ]
+ },
+ "short04": {
+  "name": "Short 04",
+  "gender": "men",
+  "length": "short",
+  "texture": "straight",
+  "form": "none",
+  "words": [
+   "slick",
+   "back",
+   "combed"
+  ]
+ },
+ "cortu_shaggy_green_hair": {
+  "name": "Shaggy long",
+  "gender": "women",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "notes": "Baked colour is green; recolour in the material"
+ },
+ "cortu_short_messy_hair": {
+  "name": "Short messy",
+  "gender": "any",
+  "length": "short",
+  "texture": "wavy",
+  "form": "none",
+  "notes": "Low-poly, stylised card look"
+ },
+ "cortu_straight_bangs": {
+  "name": "Straight with bangs",
+  "gender": "women",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "cortu_strawberry_cloud_hair": {
+  "name": "Strawberry cloud",
+  "gender": "women",
+  "length": "medium",
+  "texture": "wavy",
+  "form": "none",
+  "notes": "Stylised, low-poly"
+ },
+ "culturalibre_hair_01": {
+  "name": "Long straight (fhair01)",
+  "gender": "women",
+  "length": "long",
+  "texture": "straight",
+  "form": "none"
+ },
+ "culturalibre_hair_02": {
+  "name": "Short fluffy (mhair02)",
+  "gender": "men",
+  "length": "short",
+  "texture": "wavy",
+  "form": "none",
+  "words": [
+   "quiff",
+   "pompadour"
+  ]
+ },
+ "culturalibre_hair_05": {
+  "name": "Short layered",
+  "gender": "men",
+  "length": "short",
+  "texture": "wavy",
+  "form": "none",
+  "notes": "Stylised flat cards"
+ },
+ "culturalibre_hair_06": {
+  "name": "Short layered pink",
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "none",
+  "notes": "Stylised, baked pink; 14,688 triangles",
+  "words": [
+   "pixie",
+   "layered"
+  ]
+ },
+ "elvs_double_mh_braid": {
+  "name": "Double braid",
+  "gender": "women",
+  "length": "long",
+  "texture": "straight",
+  "form": "braids"
+ },
+ "elvs_french_braid_variation": {
+  "name": "French braid",
+  "gender": "women",
+  "length": "long",
+  "texture": "straight",
+  "form": "braids"
+ },
+ "elvs_reverse_french_braid_bun": {
+  "name": "Reverse French braid bun",
+  "gender": "women",
+  "length": "medium",
+  "texture": "straight",
+  "form": "bun",
+  "notes": "Baked purple highlights"
+ },
+ "elvs_unkempt_french_braid": {
+  "name": "Unkempt French braid",
+  "gender": "women",
+  "length": "long",
+  "texture": "straight",
+  "form": "braids"
+ },
+ "faydaen_hair_1": {
+  "name": "Messy long",
+  "gender": "women",
+  "length": "long",
+  "texture": "wavy",
+  "form": "none",
+  "notes": "Very low-poly (836 triangles), 512x1024 texture"
+ },
+ "learning_anime_hair": {
+  "drop": true,
+  "notes": "Anime style, 91,392 triangles"
+ },
+ "littleright_bobcut_hair": {
+  "name": "Bob cut",
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "bob",
+  "notes": "Baked red tint, stylised"
+ },
+ "o4saken_long01": {
+  "name": "Long loose",
+  "gender": "women",
+  "length": "long",
+  "texture": "wavy",
+  "form": "none",
+  "notes": "File says CC-BY, pack page says CC0"
+ },
+ "rehmanpolanski_hair_bun_brown": {
+  "name": "Bun",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "bun",
+  "words": [
+   "bun",
+   "man",
+   "high"
+  ]
+ },
+ "sonntag78_blond_with_headband": {
+  "name": "Blonde with headband",
+  "gender": "women",
+  "length": "medium",
+  "texture": "wavy",
+  "form": "none",
+  "notes": "Headband is part of the mesh and texture"
+ },
+ "sonntag78_junglebook_hair": {
+  "name": "Bowl cut",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "toigo_blunt_bob": {
+  "name": "Blunt bob",
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "bob",
+  "notes": "3600x3600 texture"
+ },
+ "toigo_blunt_bob_with_bangs": {
+  "name": "Blunt bob with bangs",
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "bob",
+  "notes": "3600x3600 texture"
+ },
+ "toigo_curled_under_bob": {
+  "name": "Curled-under bob",
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "bob",
+  "notes": "3600x3600 texture"
+ },
+ "toigo_curled_under_bob_with_bangs": {
+  "name": "Curled-under bob with bangs",
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "bob",
+  "notes": "3600x3600 texture"
+ },
+ "toigo_inverted_bob": {
+  "name": "Inverted bob",
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "bob",
+  "notes": "3600x3600 texture"
+ },
+ "toigo_inverted_bob_with_bangs": {
+  "name": "Inverted bob with bangs",
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "bob",
+  "notes": "3600x3600 texture"
+ },
+ "elvs_50s_updo": {
+  "name": "50s updo",
+  "gender": "women",
+  "length": "medium",
+  "texture": "straight",
+  "form": "updo"
+ },
+ "elvs_adrienne_hair": {
+  "name": "Adrienne",
+  "gender": "women",
+  "length": "long",
+  "texture": "wavy",
+  "form": "none"
+ },
+ "elvs_ashley_may_hair": {
+  "name": "Ashley May",
+  "gender": "women",
+  "length": "medium",
+  "texture": "wavy",
+  "form": "none"
+ },
+ "elvs_braided_rows": {
+  "name": "Braided rows with beads",
+  "gender": "women",
+  "length": "medium",
+  "texture": "coily",
+  "form": "cornrows",
+  "notes": "High-poly (40,928 triangles): needs P7-06 LODs"
+ },
+ "elvs_braid_bun": {
+  "name": "Woven bun",
+  "gender": "women",
+  "length": "medium",
+  "texture": "straight",
+  "form": "bun",
+  "notes": "High-poly (21,016 triangles)"
+ },
+ "elvs_daisy_hair": {
+  "name": "Daisy",
+  "gender": "women",
+  "length": "long",
+  "texture": "straight",
+  "form": "none"
+ },
+ "elvs_grump_hair": {
+  "name": "Swept back",
+  "gender": "men",
+  "length": "short",
+  "texture": "straight",
+  "form": "none"
+ },
+ "elvs_hazel_hair": {
+  "name": "Hazel",
+  "gender": "women",
+  "length": "long",
+  "texture": "wavy",
+  "form": "none"
+ },
+ "elvs_inverted_curly_bob": {
+  "name": "Inverted curly bob",
+  "gender": "women",
+  "length": "short",
+  "texture": "curly",
+  "form": "bob"
+ },
+ "elvs_island_princess_hair": {
+  "name": "Island princess",
+  "gender": "women",
+  "length": "long",
+  "texture": "straight",
+  "form": "none",
+  "notes": "Small flower baked into the texture"
+ },
+ "elvs_katherine_hair": {
+  "name": "Katherine",
+  "gender": "women",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "elvs_keylth_hair": {
+  "name": "Keylth",
+  "gender": "men",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "elvs_lady_hippy_hair": {
+  "name": "Hippy",
+  "gender": "women",
+  "length": "long",
+  "texture": "straight",
+  "form": "none"
+ },
+ "elvs_lara_hair": {
+  "name": "Long braid",
+  "gender": "women",
+  "length": "long",
+  "texture": "straight",
+  "form": "braids",
+  "notes": "High-poly (27,816 triangles); the preview shows the braid only"
+ },
+ "elvs_maxwell_hair": {
+  "name": "Maxwell",
+  "gender": "any",
+  "length": "short",
+  "texture": "wavy",
+  "form": "none",
+  "notes": "Baked red colour",
+  "words": [
+   "quiff",
+   "spiky"
+  ]
+ },
+ "elvs_micky_afro": {
+  "name": "Afro puffs",
+  "gender": "any",
+  "length": "short",
+  "texture": "coily",
+  "form": "afro",
+  "words": [
+   "puffs",
+   "afro"
+  ]
+ },
+ "elvs_short_daisy_hair": {
+  "name": "Short Daisy",
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "none",
+  "words": [
+   "lob",
+   "long",
+   "bob"
+  ]
+ },
+ "elvs_short_side_do": {
+  "name": "Short side-swept",
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "none",
+  "notes": "Very high-poly (98,660 triangles): needs P7-06 LODs"
+ },
+ "elvs_that_80s_babe_hair": {
+  "name": "Long 80s",
+  "gender": "men",
+  "length": "long",
+  "texture": "wavy",
+  "form": "none"
+ },
+ "elvs_wavy_bob": {
+  "name": "Wavy bob",
+  "gender": "women",
+  "length": "short",
+  "texture": "wavy",
+  "form": "bob"
+ },
+ "elvs_witchy_lil_bob": {
+  "name": "Fringe bob",
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "bob"
+ },
+ "culturalibre_hair_11": {
+  "drop": true,
+  "notes": "Stylised blob (looks like a skull), not a hairstyle"
+ },
+ "culturalibre_hair_12": {
+  "drop": true,
+  "notes": "Stylised blue blob, not a hairstyle"
+ },
+ "culturalibre_hair_13": {
+  "name": "Spiky ponytail",
+  "gender": "women",
+  "length": "medium",
+  "texture": "straight",
+  "form": "ponytail",
+  "notes": "High-poly (34,425 triangles)"
+ },
+ "culturalibre_hair_14": {
+  "name": "Short dark",
+  "gender": "any",
+  "length": "short",
+  "texture": "wavy",
+  "form": "none"
+ },
+ "culturalibre_hair_17": {
+  "name": "Long wavy",
+  "gender": "women",
+  "length": "long",
+  "texture": "wavy",
+  "form": "none"
+ },
+ "culturalibre_hair_18": {
+  "name": "Bob with fringe",
+  "gender": "women",
+  "length": "medium",
+  "texture": "straight",
+  "form": "bob"
+ },
+ "grinsegold_wig_bow_tie": {
+  "drop": true,
+  "notes": "Faceted wig geometry, poor"
+ },
+ "grinsegold_wig_bun_blonde_braids": {
+  "drop": true,
+  "notes": "Faceted wig geometry, poor"
+ },
+ "o4saken_chinesebob01": {
+  "name": "Chinese bob",
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "bob"
+ },
+ "o4saken_curly01": {
+  "name": "Curly",
+  "gender": "women",
+  "length": "medium",
+  "texture": "curly",
+  "form": "none",
+  "notes": "Very high-poly (120,022 triangles): needs P7-06 LODs"
+ },
+ "punkduck_alpha7_curly": {
+  "name": "Curly (alpha 7)",
+  "gender": "any",
+  "length": "medium",
+  "texture": "curly",
+  "form": "none"
+ },
+ "punkduck_alpha7_curly2": {
+  "name": "Curly 2 (alpha 7)",
+  "gender": "any",
+  "length": "medium",
+  "texture": "curly",
+  "form": "none"
+ },
+ "punkduck_alpha7_long": {
+  "name": "Long (alpha 7)",
+  "gender": "any",
+  "length": "long",
+  "texture": "straight",
+  "form": "none"
+ },
+ "punkduck_alpha7_long2": {
+  "name": "Long 2 (alpha 7)",
+  "gender": "any",
+  "length": "long",
+  "texture": "straight",
+  "form": "none"
+ },
+ "culturalibre_faun_beard": {
+  "name": "Faun beard",
+  "gender": "men",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "grinsegold_beard_sigmund_wip": {
+  "name": "Sigmund beard",
+  "gender": "men",
+  "length": "medium",
+  "texture": "wavy",
+  "form": "none",
+  "notes": "Work in progress, 878 triangles"
+ },
+ "rehmanpolanski_beard_viking": {
+  "name": "Viking beard",
+  "gender": "men",
+  "length": "long",
+  "texture": "straight",
+  "form": "none"
+ },
+ "rehmanpolanski_moustache_viking": {
+  "name": "Viking moustache",
+  "gender": "men",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "wdg_scruffy_beard": {
+  "name": "Scruffy beard",
+  "gender": "men",
+  "length": "medium",
+  "texture": "wavy",
+  "form": "none"
+ },
+ "culturalibre_dal_moustache": {
+  "name": "Dali moustache",
+  "gender": "men",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "elvs_scruffy_beard1": {
+  "name": "Long scruffy beard",
+  "gender": "men",
+  "length": "long",
+  "texture": "wavy",
+  "form": "none"
+ },
+ "grinsegold_full_beard": {
+  "name": "Full beard",
+  "gender": "men",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "grinsegold_moustache": {
+  "name": "Moustache",
+  "gender": "men",
+  "length": "short",
+  "texture": "straight",
+  "form": "none",
+  "notes": "Only 120 triangles"
+ },
+ "afro_hair_ponytail": {
+  "name": "Afro ponytail",
+  "gender": "women",
+  "length": "medium",
+  "texture": "coily",
+  "form": "ponytail",
+  "notes": "4096x4096 texture"
+ },
+ "afro_ponytail_slick_down": {
+  "name": "Afro ponytail slicked down",
+  "gender": "women",
+  "length": "medium",
+  "texture": "coily",
+  "form": "ponytail"
+ },
+ "moustace_light": {
+  "name": "Light moustache",
+  "gender": "men",
+  "length": "short",
+  "texture": "straight",
+  "form": "none",
+  "notes": "No preview picture"
+ },
+ "moustache_thick": {
+  "name": "Thick moustache",
+  "gender": "men",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "notes": "No preview picture"
+ },
+ "goatee": {
+  "name": "Goatee",
+  "gender": "men",
+  "length": "short",
+  "texture": "straight",
+  "form": "none",
+  "notes": "No preview picture"
+ },
+ "goatee_long": {
+  "name": "Long goatee",
+  "gender": "men",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "notes": "No preview picture"
+ },
+ "beard": {
+  "name": "Short beard",
+  "gender": "men",
+  "length": "short",
+  "texture": "straight",
+  "form": "none",
+  "notes": "No preview picture"
+ },
+ "mutton_chops": {
+  "name": "Mutton chops",
+  "gender": "men",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "notes": "No preview picture; no texture file"
+ },
+ "two_briaded_cornrows_male": {
+  "name": "Two cornrows (male)",
+  "gender": "men",
+  "length": "medium",
+  "texture": "coily",
+  "form": "cornrows",
+  "notes": "No preview picture; tags from the name"
+ },
+ "two_braided_cornrows_female": {
+  "name": "Two cornrows (female)",
+  "gender": "women",
+  "length": "long",
+  "texture": "coily",
+  "form": "cornrows",
+  "notes": "No preview picture; tags from the name"
+ },
+ "low_taper_fade": {
+  "name": "Low taper fade",
+  "gender": "men",
+  "length": "buzz",
+  "texture": "coily",
+  "form": "fade",
+  "notes": "No preview picture; tags from the name"
+ },
+ "dreads_with_taper_fade": {
+  "name": "Dreads with fade",
+  "gender": "men",
+  "length": "short",
+  "texture": "coily",
+  "form": "dreads"
+ },
+ "short_hair_b": {
+  "name": "Short hair B",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "words": [
+   "curtains",
+   "curtain",
+   "bangs",
+   "middle",
+   "part"
+  ]
+ },
+ "low_taper_fade_v2": {
+  "name": "Low taper fade V2",
+  "gender": "men",
+  "length": "buzz",
+  "texture": "coily",
+  "form": "fade",
+  "notes": "Reads as a high-top fade. The male binding the library build made was corrupt (seen 14 December 2026); bind_male.npz and mesh.npz were redone from the female binding. Check this entry after a rebuild",
+  "words": [
+   "high",
+   "flat",
+   "top"
+  ]
+ },
+ "eyebrow001": {
+  "name": "Eyebrow 01",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "eyebrow002": {
+  "name": "Eyebrow 02",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "eyebrow003": {
+  "name": "Eyebrow 03",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "eyebrow004": {
+  "name": "Eyebrow 04",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "eyebrow005": {
+  "name": "Eyebrow 05",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "eyebrow006": {
+  "name": "Eyebrow 06",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "eyebrow007": {
+  "name": "Eyebrow 07",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "eyebrow008": {
+  "name": "Eyebrow 08",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "eyebrow009": {
+  "name": "Eyebrow 09",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "eyebrow010": {
+  "name": "Eyebrow 10",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "eyebrow011": {
+  "name": "Eyebrow 11",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "eyebrow012": {
+  "name": "Eyebrow 12",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none"
+ },
+ "mindfront_eyebrows_01": {
+  "name": "Mindfront brows 01",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "notes": "Strand-built mesh, no texture file, high triangle count: needs P7-06 LODs"
+ },
+ "mindfront_eyebrows_02": {
+  "name": "Mindfront brows 02",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "notes": "Strand-built mesh, no texture file, high triangle count: needs P7-06 LODs"
+ },
+ "mindfront_eyebrows_03": {
+  "name": "Mindfront brows 03",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "notes": "Strand-built mesh, no texture file, high triangle count: needs P7-06 LODs"
+ },
+ "mindfront_eyebrows_04": {
+  "name": "Mindfront brows 04",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "notes": "Strand-built mesh, no texture file, high triangle count: needs P7-06 LODs"
+ },
+ "mindfront_eyebrows_05": {
+  "name": "Mindfront brows 05",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "notes": "Strand-built mesh, no texture file, high triangle count: needs P7-06 LODs"
+ },
+ "mindfront_eyebrows_06": {
+  "name": "Mindfront brows 06",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "notes": "Strand-built mesh, no texture file, high triangle count: needs P7-06 LODs"
+ },
+ "mindfront_eyebrows_07": {
+  "name": "Mindfront brows 07",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "notes": "Strand-built mesh, no texture file, high triangle count: needs P7-06 LODs"
+ },
+ "mindfront_eyebrows_08": {
+  "name": "Mindfront brows 08",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "notes": "Strand-built mesh, no texture file, high triangle count: needs P7-06 LODs"
+ },
+ "mindfront_eyebrows_09": {
+  "name": "Mindfront brows 09",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "notes": "Strand-built mesh, no texture file, high triangle count: needs P7-06 LODs"
+ },
+ "mindfront_eyebrows_10": {
+  "name": "Mindfront brows 10",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "notes": "Strand-built mesh, no texture file, high triangle count: needs P7-06 LODs"
+ },
+ "mindfront_eyebrows_11": {
+  "name": "Mindfront brows 11",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "notes": "Strand-built mesh, no texture file, high triangle count: needs P7-06 LODs"
+ },
+ "mindfront_eyebrows_12": {
+  "name": "Mindfront brows 12",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "notes": "Strand-built mesh, no texture file, high triangle count: needs P7-06 LODs"
+ },
+ "mindfront_eyebrows_13": {
+  "name": "Mindfront brows 13",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "notes": "Strand-built mesh, no texture file, high triangle count: needs P7-06 LODs"
+ },
+ "mindfront_eyebrows_14": {
+  "name": "Mindfront brows 14",
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "notes": "Strand-built mesh, no texture file, high triangle count: needs P7-06 LODs"
+ }
+}

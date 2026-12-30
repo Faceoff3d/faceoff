@@ -1,0 +1,1424 @@
+{
+ "_about": "Face-Off's starting-shape sliders (P2-05): MakeHuman modelling targets (CC0) read at the vertices of the default heads. Written by tools/build_start_targets.py; read by faceoff/start_shape.py. The moves themselves are in start_targets_<kind>.npz.",
+ "version": 1,
+ "licence": "CC0-1.0",
+ "source": "MakeHuman targets as shipped with MPFB (data/targets)",
+ "groups": [
+  "body",
+  "head",
+  "jaw",
+  "nose",
+  "mouth",
+  "eyes",
+  "brows",
+  "cheeks",
+  "forehead",
+  "ears"
+ ],
+ "kinds": {
+  "male": {
+   "verts": 3384,
+   "file": "start_targets_male.npz",
+   "map_error_mm": 0.00012,
+   "map_error_mean_mm": 4.4e-05,
+   "sides": {
+    "head_wider.decr": {
+     "verts": 3044,
+     "most_mm": 17.0
+    },
+    "head_wider.incr": {
+     "verts": 3044,
+     "most_mm": 17.0
+    },
+    "head_taller.decr": {
+     "verts": 3072,
+     "most_mm": 23.1
+    },
+    "head_taller.incr": {
+     "verts": 3072,
+     "most_mm": 23.1
+    },
+    "head_deeper.decr": {
+     "verts": 2491,
+     "most_mm": 7.7
+    },
+    "head_deeper.incr": {
+     "verts": 2491,
+     "most_mm": 11.3
+    },
+    "face_fuller.decr": {
+     "verts": 669,
+     "most_mm": 7.43
+    },
+    "face_fuller.incr": {
+     "verts": 730,
+     "most_mm": 14.23
+    },
+    "jaw_wider.decr": {
+     "verts": 178,
+     "most_mm": 8.51
+    },
+    "jaw_wider.incr": {
+     "verts": 571,
+     "most_mm": 13.99
+    },
+    "chin_wider.decr": {
+     "verts": 141,
+     "most_mm": 5.11
+    },
+    "chin_wider.incr": {
+     "verts": 198,
+     "most_mm": 11.9
+    },
+    "chin_longer.decr": {
+     "verts": 257,
+     "most_mm": 9.9
+    },
+    "chin_longer.incr": {
+     "verts": 389,
+     "most_mm": 20.5
+    },
+    "chin_forward.decr": {
+     "verts": 173,
+     "most_mm": 9.1
+    },
+    "chin_forward.incr": {
+     "verts": 108,
+     "most_mm": 11.9
+    },
+    "nose_wider.decr": {
+     "verts": 281,
+     "most_mm": 4.6
+    },
+    "nose_wider.incr": {
+     "verts": 417,
+     "most_mm": 3.4
+    },
+    "nose_longer.decr": {
+     "verts": 304,
+     "most_mm": 7.7
+    },
+    "nose_longer.incr": {
+     "verts": 363,
+     "most_mm": 5.5
+    },
+    "nose_forward.decr": {
+     "verts": 311,
+     "most_mm": 11.8
+    },
+    "nose_forward.incr": {
+     "verts": 335,
+     "most_mm": 8.6
+    },
+    "mouth_wider.decr": {
+     "verts": 466,
+     "most_mm": 5.5
+    },
+    "mouth_wider.incr": {
+     "verts": 555,
+     "most_mm": 5.01
+    },
+    "lips_fuller.decr": {
+     "verts": 338,
+     "most_mm": 3.5
+    },
+    "lips_fuller.incr": {
+     "verts": 504,
+     "most_mm": 4.1
+    },
+    "mouth_higher.decr": {
+     "verts": 442,
+     "most_mm": 9.1
+    },
+    "mouth_higher.incr": {
+     "verts": 396,
+     "most_mm": 6.48
+    },
+    "eyes_larger.decr": {
+     "verts": 633,
+     "most_mm": 3.78
+    },
+    "eyes_larger.incr": {
+     "verts": 636,
+     "most_mm": 2.41
+    },
+    "eyes_apart.decr": {
+     "verts": 660,
+     "most_mm": 3.4
+    },
+    "eyes_apart.incr": {
+     "verts": 751,
+     "most_mm": 4.6
+    },
+    "brows_higher.decr": {
+     "verts": 266,
+     "most_mm": 8.4
+    },
+    "brows_higher.incr": {
+     "verts": 315,
+     "most_mm": 7.13
+    },
+    "cheekbones.decr": {
+     "verts": 168,
+     "most_mm": 2.58
+    },
+    "cheekbones.incr": {
+     "verts": 118,
+     "most_mm": 8.1
+    },
+    "cheeks_fuller.decr": {
+     "verts": 278,
+     "most_mm": 6.92
+    },
+    "cheeks_fuller.incr": {
+     "verts": 403,
+     "most_mm": 9.46
+    },
+    "ears_larger.decr": {
+     "verts": 1010,
+     "most_mm": 10.52
+    },
+    "ears_larger.incr": {
+     "verts": 1016,
+     "most_mm": 10.85
+    },
+    "head_back_deeper.decr": {
+     "verts": 374,
+     "most_mm": 27.12
+    },
+    "head_back_deeper.incr": {
+     "verts": 378,
+     "most_mm": 29.84
+    },
+    "head_oval.incr": {
+     "verts": 1827,
+     "most_mm": 12.97
+    },
+    "head_round.incr": {
+     "verts": 1737,
+     "most_mm": 12.05
+    },
+    "head_square.incr": {
+     "verts": 500,
+     "most_mm": 11.03
+    },
+    "head_rectangular.incr": {
+     "verts": 460,
+     "most_mm": 14.6
+    },
+    "head_triangular.incr": {
+     "verts": 579,
+     "most_mm": 13.25
+    },
+    "head_inverted.incr": {
+     "verts": 1518,
+     "most_mm": 8.01
+    },
+    "head_diamond.incr": {
+     "verts": 525,
+     "most_mm": 16.9
+    },
+    "jaw_forward.decr": {
+     "verts": 354,
+     "most_mm": 7.9
+    },
+    "jaw_forward.incr": {
+     "verts": 242,
+     "most_mm": 7.0
+    },
+    "jaw_lower.decr": {
+     "verts": 50,
+     "most_mm": 4.26
+    },
+    "jaw_lower.incr": {
+     "verts": 42,
+     "most_mm": 5.63
+    },
+    "nose_hump.decr": {
+     "verts": 28,
+     "most_mm": 3.33
+    },
+    "nose_hump.incr": {
+     "verts": 375,
+     "most_mm": 4.47
+    },
+    "nose_tip_up.decr": {
+     "verts": 98,
+     "most_mm": 15.39
+    },
+    "nose_tip_up.incr": {
+     "verts": 77,
+     "most_mm": 4.6
+    },
+    "nostrils_wider.decr": {
+     "verts": 167,
+     "most_mm": 2.43
+    },
+    "nostrils_wider.incr": {
+     "verts": 221,
+     "most_mm": 5.0
+    },
+    "mouth_forward.decr": {
+     "verts": 517,
+     "most_mm": 6.4
+    },
+    "mouth_forward.incr": {
+     "verts": 490,
+     "most_mm": 10.3
+    },
+    "eyes_higher.decr": {
+     "verts": 649,
+     "most_mm": 2.9
+    },
+    "eyes_higher.incr": {
+     "verts": 664,
+     "most_mm": 6.1
+    },
+    "brows_angle.decr": {
+     "verts": 444,
+     "most_mm": 9.2
+    },
+    "brows_angle.incr": {
+     "verts": 270,
+     "most_mm": 8.08
+    },
+    "forehead_taller.decr": {
+     "verts": 140,
+     "most_mm": 21.8
+    },
+    "forehead_taller.incr": {
+     "verts": 140,
+     "most_mm": 37.9
+    },
+    "forehead_forward.decr": {
+     "verts": 170,
+     "most_mm": 15.07
+    },
+    "forehead_forward.incr": {
+     "verts": 250,
+     "most_mm": 14.4
+    },
+    "temples_wider.decr": {
+     "verts": 90,
+     "most_mm": 8.1
+    },
+    "temples_wider.incr": {
+     "verts": 204,
+     "most_mm": 6.5
+    },
+    "ears_higher.decr": {
+     "verts": 970,
+     "most_mm": 20.0
+    },
+    "ears_higher.incr": {
+     "verts": 970,
+     "most_mm": 20.0
+    },
+    "ears_back.decr": {
+     "verts": 1022,
+     "most_mm": 12.5
+    },
+    "ears_back.incr": {
+     "verts": 1000,
+     "most_mm": 10.0
+    },
+    "age.decr": {
+     "verts": 3384,
+     "most_mm": 61.13
+    },
+    "age.incr": {
+     "verts": 3384,
+     "most_mm": 38.78
+    },
+    "weight.decr": {
+     "verts": 3384,
+     "most_mm": 6.55
+    },
+    "weight.incr": {
+     "verts": 3384,
+     "most_mm": 14.63
+    },
+    "muscle.decr": {
+     "verts": 3384,
+     "most_mm": 25.64
+    },
+    "muscle.incr": {
+     "verts": 3384,
+     "most_mm": 15.19
+    },
+    "proportions.decr": {
+     "verts": 262,
+     "most_mm": 30.31
+    },
+    "proportions.incr": {
+     "verts": 136,
+     "most_mm": 34.72
+    }
+   }
+  },
+  "female": {
+   "verts": 3443,
+   "file": "start_targets_female.npz",
+   "map_error_mm": 0.00012,
+   "map_error_mean_mm": 4.3e-05,
+   "sides": {
+    "head_wider.decr": {
+     "verts": 3030,
+     "most_mm": 17.0
+    },
+    "head_wider.incr": {
+     "verts": 3030,
+     "most_mm": 17.0
+    },
+    "head_taller.decr": {
+     "verts": 3057,
+     "most_mm": 23.1
+    },
+    "head_taller.incr": {
+     "verts": 3057,
+     "most_mm": 23.1
+    },
+    "head_deeper.decr": {
+     "verts": 2476,
+     "most_mm": 7.7
+    },
+    "head_deeper.incr": {
+     "verts": 2476,
+     "most_mm": 11.3
+    },
+    "face_fuller.decr": {
+     "verts": 669,
+     "most_mm": 7.43
+    },
+    "face_fuller.incr": {
+     "verts": 730,
+     "most_mm": 14.23
+    },
+    "jaw_wider.decr": {
+     "verts": 178,
+     "most_mm": 8.51
+    },
+    "jaw_wider.incr": {
+     "verts": 571,
+     "most_mm": 13.99
+    },
+    "chin_wider.decr": {
+     "verts": 141,
+     "most_mm": 5.11
+    },
+    "chin_wider.incr": {
+     "verts": 198,
+     "most_mm": 11.9
+    },
+    "chin_longer.decr": {
+     "verts": 257,
+     "most_mm": 9.9
+    },
+    "chin_longer.incr": {
+     "verts": 389,
+     "most_mm": 20.5
+    },
+    "chin_forward.decr": {
+     "verts": 173,
+     "most_mm": 9.1
+    },
+    "chin_forward.incr": {
+     "verts": 108,
+     "most_mm": 11.9
+    },
+    "nose_wider.decr": {
+     "verts": 275,
+     "most_mm": 4.6
+    },
+    "nose_wider.incr": {
+     "verts": 411,
+     "most_mm": 3.4
+    },
+    "nose_longer.decr": {
+     "verts": 298,
+     "most_mm": 7.7
+    },
+    "nose_longer.incr": {
+     "verts": 357,
+     "most_mm": 5.5
+    },
+    "nose_forward.decr": {
+     "verts": 305,
+     "most_mm": 11.8
+    },
+    "nose_forward.incr": {
+     "verts": 329,
+     "most_mm": 8.6
+    },
+    "mouth_wider.decr": {
+     "verts": 474,
+     "most_mm": 5.5
+    },
+    "mouth_wider.incr": {
+     "verts": 558,
+     "most_mm": 5.01
+    },
+    "lips_fuller.decr": {
+     "verts": 342,
+     "most_mm": 3.5
+    },
+    "lips_fuller.incr": {
+     "verts": 508,
+     "most_mm": 4.1
+    },
+    "mouth_higher.decr": {
+     "verts": 450,
+     "most_mm": 9.1
+    },
+    "mouth_higher.incr": {
+     "verts": 404,
+     "most_mm": 6.48
+    },
+    "eyes_larger.decr": {
+     "verts": 616,
+     "most_mm": 3.78
+    },
+    "eyes_larger.incr": {
+     "verts": 619,
+     "most_mm": 2.41
+    },
+    "eyes_apart.decr": {
+     "verts": 643,
+     "most_mm": 3.4
+    },
+    "eyes_apart.incr": {
+     "verts": 734,
+     "most_mm": 4.6
+    },
+    "brows_higher.decr": {
+     "verts": 264,
+     "most_mm": 8.4
+    },
+    "brows_higher.incr": {
+     "verts": 313,
+     "most_mm": 7.13
+    },
+    "cheekbones.decr": {
+     "verts": 168,
+     "most_mm": 2.58
+    },
+    "cheekbones.incr": {
+     "verts": 118,
+     "most_mm": 8.1
+    },
+    "cheeks_fuller.decr": {
+     "verts": 279,
+     "most_mm": 6.92
+    },
+    "cheeks_fuller.incr": {
+     "verts": 404,
+     "most_mm": 9.46
+    },
+    "ears_larger.decr": {
+     "verts": 1010,
+     "most_mm": 10.52
+    },
+    "ears_larger.incr": {
+     "verts": 1016,
+     "most_mm": 10.85
+    },
+    "head_back_deeper.decr": {
+     "verts": 374,
+     "most_mm": 27.12
+    },
+    "head_back_deeper.incr": {
+     "verts": 378,
+     "most_mm": 29.84
+    },
+    "head_oval.incr": {
+     "verts": 1826,
+     "most_mm": 12.97
+    },
+    "head_round.incr": {
+     "verts": 1737,
+     "most_mm": 12.05
+    },
+    "head_square.incr": {
+     "verts": 500,
+     "most_mm": 11.03
+    },
+    "head_rectangular.incr": {
+     "verts": 460,
+     "most_mm": 14.6
+    },
+    "head_triangular.incr": {
+     "verts": 579,
+     "most_mm": 13.25
+    },
+    "head_inverted.incr": {
+     "verts": 1526,
+     "most_mm": 8.01
+    },
+    "head_diamond.incr": {
+     "verts": 525,
+     "most_mm": 16.9
+    },
+    "jaw_forward.decr": {
+     "verts": 357,
+     "most_mm": 7.9
+    },
+    "jaw_forward.incr": {
+     "verts": 245,
+     "most_mm": 7.0
+    },
+    "jaw_lower.decr": {
+     "verts": 50,
+     "most_mm": 4.26
+    },
+    "jaw_lower.incr": {
+     "verts": 42,
+     "most_mm": 5.63
+    },
+    "nose_hump.decr": {
+     "verts": 28,
+     "most_mm": 3.33
+    },
+    "nose_hump.incr": {
+     "verts": 369,
+     "most_mm": 4.47
+    },
+    "nose_tip_up.decr": {
+     "verts": 94,
+     "most_mm": 15.39
+    },
+    "nose_tip_up.incr": {
+     "verts": 77,
+     "most_mm": 4.6
+    },
+    "nostrils_wider.decr": {
+     "verts": 161,
+     "most_mm": 2.43
+    },
+    "nostrils_wider.incr": {
+     "verts": 215,
+     "most_mm": 5.0
+    },
+    "mouth_forward.decr": {
+     "verts": 521,
+     "most_mm": 6.4
+    },
+    "mouth_forward.incr": {
+     "verts": 495,
+     "most_mm": 10.3
+    },
+    "eyes_higher.decr": {
+     "verts": 632,
+     "most_mm": 2.9
+    },
+    "eyes_higher.incr": {
+     "verts": 647,
+     "most_mm": 6.1
+    },
+    "brows_angle.decr": {
+     "verts": 444,
+     "most_mm": 9.2
+    },
+    "brows_angle.incr": {
+     "verts": 270,
+     "most_mm": 8.08
+    },
+    "forehead_taller.decr": {
+     "verts": 140,
+     "most_mm": 21.8
+    },
+    "forehead_taller.incr": {
+     "verts": 140,
+     "most_mm": 37.9
+    },
+    "forehead_forward.decr": {
+     "verts": 170,
+     "most_mm": 15.07
+    },
+    "forehead_forward.incr": {
+     "verts": 250,
+     "most_mm": 14.4
+    },
+    "temples_wider.decr": {
+     "verts": 90,
+     "most_mm": 8.1
+    },
+    "temples_wider.incr": {
+     "verts": 204,
+     "most_mm": 6.5
+    },
+    "ears_higher.decr": {
+     "verts": 970,
+     "most_mm": 20.0
+    },
+    "ears_higher.incr": {
+     "verts": 970,
+     "most_mm": 20.0
+    },
+    "ears_back.decr": {
+     "verts": 1022,
+     "most_mm": 12.5
+    },
+    "ears_back.incr": {
+     "verts": 1000,
+     "most_mm": 10.0
+    },
+    "age.decr": {
+     "verts": 3443,
+     "most_mm": 58.66
+    },
+    "age.incr": {
+     "verts": 3443,
+     "most_mm": 29.27
+    },
+    "weight.decr": {
+     "verts": 3443,
+     "most_mm": 26.73
+    },
+    "weight.incr": {
+     "verts": 187,
+     "most_mm": 6.58
+    },
+    "muscle.decr": {
+     "verts": 180,
+     "most_mm": 0.99
+    },
+    "muscle.incr": {
+     "verts": 3443,
+     "most_mm": 14.36
+    },
+    "proportions.decr": {
+     "verts": 3443,
+     "most_mm": 9.29
+    },
+    "proportions.incr": {
+     "verts": 3443,
+     "most_mm": 14.65
+    }
+   }
+  }
+ },
+ "sliders": [
+  {
+   "name": "age",
+   "label": "Age",
+   "tip": "Younger (towards a child of about ten) or older (towards ninety)",
+   "group": "body",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": true,
+   "decr": [
+    "macrodetails (age 0.1875)"
+   ],
+   "incr": [
+    "macrodetails (age 1.0)"
+   ]
+  },
+  {
+   "name": "weight",
+   "label": "Weight",
+   "tip": "Thinner or heavier",
+   "group": "body",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": true,
+   "decr": [
+    "macrodetails (weight 0.0)"
+   ],
+   "incr": [
+    "macrodetails (weight 1.0)"
+   ]
+  },
+  {
+   "name": "muscle",
+   "label": "Muscle",
+   "tip": "Less or more muscle",
+   "group": "body",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": true,
+   "decr": [
+    "macrodetails (muscle 0.0)"
+   ],
+   "incr": [
+    "macrodetails (muscle 1.0)"
+   ]
+  },
+  {
+   "name": "proportions",
+   "label": "Proportions",
+   "tip": "MakeHuman's body proportions, from uncommon to idealised",
+   "group": "body",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": true,
+   "decr": [
+    "macrodetails (proportions 0.0)"
+   ],
+   "incr": [
+    "macrodetails (proportions 1.0)"
+   ]
+  },
+  {
+   "name": "head_wider",
+   "label": "Head wider",
+   "tip": "",
+   "group": "head",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "head/head-scale-horiz-decr.target.gz"
+   ],
+   "incr": [
+    "head/head-scale-horiz-incr.target.gz"
+   ]
+  },
+  {
+   "name": "head_taller",
+   "label": "Head taller",
+   "tip": "",
+   "group": "head",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "head/head-scale-vert-decr.target.gz"
+   ],
+   "incr": [
+    "head/head-scale-vert-incr.target.gz"
+   ]
+  },
+  {
+   "name": "head_deeper",
+   "label": "Head deeper",
+   "tip": "",
+   "group": "head",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "head/head-scale-depth-decr.target.gz"
+   ],
+   "incr": [
+    "head/head-scale-depth-incr.target.gz"
+   ]
+  },
+  {
+   "name": "face_fuller",
+   "label": "Face fuller",
+   "tip": "",
+   "group": "head",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "head/head-fat-decr.target.gz"
+   ],
+   "incr": [
+    "head/head-fat-incr.target.gz"
+   ]
+  },
+  {
+   "name": "jaw_wider",
+   "label": "Jaw wider",
+   "tip": "",
+   "group": "jaw",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "chin/chin-bones-decr.target.gz"
+   ],
+   "incr": [
+    "chin/chin-bones-incr.target.gz"
+   ]
+  },
+  {
+   "name": "chin_wider",
+   "label": "Chin wider",
+   "tip": "",
+   "group": "jaw",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "chin/chin-width-decr.target.gz"
+   ],
+   "incr": [
+    "chin/chin-width-incr.target.gz"
+   ]
+  },
+  {
+   "name": "chin_longer",
+   "label": "Chin longer",
+   "tip": "",
+   "group": "jaw",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "chin/chin-height-decr.target.gz"
+   ],
+   "incr": [
+    "chin/chin-height-incr.target.gz"
+   ]
+  },
+  {
+   "name": "chin_forward",
+   "label": "Chin forward",
+   "tip": "",
+   "group": "jaw",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "chin/chin-prominent-decr.target.gz"
+   ],
+   "incr": [
+    "chin/chin-prominent-incr.target.gz"
+   ]
+  },
+  {
+   "name": "nose_wider",
+   "label": "Nose wider",
+   "tip": "",
+   "group": "nose",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "nose/nose-scale-horiz-decr.target.gz"
+   ],
+   "incr": [
+    "nose/nose-scale-horiz-incr.target.gz"
+   ]
+  },
+  {
+   "name": "nose_longer",
+   "label": "Nose longer",
+   "tip": "",
+   "group": "nose",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "nose/nose-scale-vert-decr.target.gz"
+   ],
+   "incr": [
+    "nose/nose-scale-vert-incr.target.gz"
+   ]
+  },
+  {
+   "name": "nose_forward",
+   "label": "Nose further out",
+   "tip": "",
+   "group": "nose",
+   "least": -0.9,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "nose/nose-scale-depth-decr.target.gz"
+   ],
+   "incr": [
+    "nose/nose-scale-depth-incr.target.gz"
+   ]
+  },
+  {
+   "name": "mouth_wider",
+   "label": "Mouth wider",
+   "tip": "",
+   "group": "mouth",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "mouth/mouth-scale-horiz-decr.target.gz"
+   ],
+   "incr": [
+    "mouth/mouth-scale-horiz-incr.target.gz"
+   ]
+  },
+  {
+   "name": "lips_fuller",
+   "label": "Lips fuller",
+   "tip": "",
+   "group": "mouth",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "mouth/mouth-scale-vert-decr.target.gz"
+   ],
+   "incr": [
+    "mouth/mouth-scale-vert-incr.target.gz"
+   ]
+  },
+  {
+   "name": "mouth_higher",
+   "label": "Mouth higher",
+   "tip": "",
+   "group": "mouth",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "mouth/mouth-trans-down.target.gz"
+   ],
+   "incr": [
+    "mouth/mouth-trans-up.target.gz"
+   ]
+  },
+  {
+   "name": "eyes_larger",
+   "label": "Eyes larger",
+   "tip": "",
+   "group": "eyes",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "eyes/l-eye-scale-decr.target.gz",
+    "eyes/r-eye-scale-decr.target.gz"
+   ],
+   "incr": [
+    "eyes/l-eye-scale-incr.target.gz",
+    "eyes/r-eye-scale-incr.target.gz"
+   ]
+  },
+  {
+   "name": "eyes_apart",
+   "label": "Eyes further apart",
+   "tip": "",
+   "group": "eyes",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "eyes/l-eye-trans-in.target.gz",
+    "eyes/r-eye-trans-in.target.gz"
+   ],
+   "incr": [
+    "eyes/l-eye-trans-out.target.gz",
+    "eyes/r-eye-trans-out.target.gz"
+   ]
+  },
+  {
+   "name": "brows_higher",
+   "label": "Brows higher",
+   "tip": "",
+   "group": "brows",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "eyebrows/eyebrows-trans-down.target.gz"
+   ],
+   "incr": [
+    "eyebrows/eyebrows-trans-up.target.gz"
+   ]
+  },
+  {
+   "name": "cheekbones",
+   "label": "Cheekbones stronger",
+   "tip": "",
+   "group": "cheeks",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "cheek/l-cheek-bones-decr.target.gz",
+    "cheek/r-cheek-bones-decr.target.gz"
+   ],
+   "incr": [
+    "cheek/l-cheek-bones-incr.target.gz",
+    "cheek/r-cheek-bones-incr.target.gz"
+   ]
+  },
+  {
+   "name": "cheeks_fuller",
+   "label": "Cheeks fuller",
+   "tip": "",
+   "group": "cheeks",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "cheek/l-cheek-volume-decr.target.gz",
+    "cheek/r-cheek-volume-decr.target.gz"
+   ],
+   "incr": [
+    "cheek/l-cheek-volume-incr.target.gz",
+    "cheek/r-cheek-volume-incr.target.gz"
+   ]
+  },
+  {
+   "name": "ears_larger",
+   "label": "Ears larger",
+   "tip": "",
+   "group": "ears",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": true,
+   "macro": false,
+   "decr": [
+    "ears/l-ear-scale-decr.target.gz",
+    "ears/r-ear-scale-decr.target.gz"
+   ],
+   "incr": [
+    "ears/l-ear-scale-incr.target.gz",
+    "ears/r-ear-scale-incr.target.gz"
+   ]
+  },
+  {
+   "name": "head_back_deeper",
+   "label": "Back of the head deeper",
+   "tip": "",
+   "group": "head",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [
+    "head/head-back-scale-depth-decr.target.gz"
+   ],
+   "incr": [
+    "head/head-back-scale-depth-incr.target.gz"
+   ]
+  },
+  {
+   "name": "head_oval",
+   "label": "Oval face",
+   "tip": "",
+   "group": "head",
+   "least": 0.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [],
+   "incr": [
+    "head/head-oval.target.gz"
+   ]
+  },
+  {
+   "name": "head_round",
+   "label": "Round face",
+   "tip": "",
+   "group": "head",
+   "least": 0.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [],
+   "incr": [
+    "head/head-round.target.gz"
+   ]
+  },
+  {
+   "name": "head_square",
+   "label": "Square face",
+   "tip": "",
+   "group": "head",
+   "least": 0.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [],
+   "incr": [
+    "head/head-square.target.gz"
+   ]
+  },
+  {
+   "name": "head_rectangular",
+   "label": "Long face",
+   "tip": "",
+   "group": "head",
+   "least": 0.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [],
+   "incr": [
+    "head/head-rectangular.target.gz"
+   ]
+  },
+  {
+   "name": "head_triangular",
+   "label": "Face wider below",
+   "tip": "",
+   "group": "head",
+   "least": 0.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [],
+   "incr": [
+    "head/head-triangular.target.gz"
+   ]
+  },
+  {
+   "name": "head_inverted",
+   "label": "Face wider above",
+   "tip": "",
+   "group": "head",
+   "least": 0.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [],
+   "incr": [
+    "head/head-invertedtriangular.target.gz"
+   ]
+  },
+  {
+   "name": "head_diamond",
+   "label": "Diamond face",
+   "tip": "",
+   "group": "head",
+   "least": 0.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [],
+   "incr": [
+    "head/head-diamond.target.gz"
+   ]
+  },
+  {
+   "name": "jaw_forward",
+   "label": "Lower jaw forward",
+   "tip": "",
+   "group": "jaw",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [
+    "chin/chin-prognathism-decr.target.gz"
+   ],
+   "incr": [
+    "chin/chin-prognathism-incr.target.gz"
+   ]
+  },
+  {
+   "name": "jaw_lower",
+   "label": "Jaw corner lower",
+   "tip": "",
+   "group": "jaw",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [
+    "chin/chin-jaw-drop-decr.target.gz"
+   ],
+   "incr": [
+    "chin/chin-jaw-drop-incr.target.gz"
+   ]
+  },
+  {
+   "name": "nose_hump",
+   "label": "Nose hump",
+   "tip": "",
+   "group": "nose",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [
+    "nose/nose-hump-decr.target.gz"
+   ],
+   "incr": [
+    "nose/nose-hump-incr.target.gz"
+   ]
+  },
+  {
+   "name": "nose_tip_up",
+   "label": "Nose tip up",
+   "tip": "",
+   "group": "nose",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [
+    "nose/nose-point-down.target.gz"
+   ],
+   "incr": [
+    "nose/nose-point-up.target.gz"
+   ]
+  },
+  {
+   "name": "nostrils_wider",
+   "label": "Nostrils wider",
+   "tip": "",
+   "group": "nose",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [
+    "nose/nose-nostrils-width-decr.target.gz"
+   ],
+   "incr": [
+    "nose/nose-nostrils-width-incr.target.gz"
+   ]
+  },
+  {
+   "name": "mouth_forward",
+   "label": "Mouth forward",
+   "tip": "",
+   "group": "mouth",
+   "least": -1.0,
+   "most": 0.6,
+   "shown": false,
+   "macro": false,
+   "decr": [
+    "mouth/mouth-trans-backward.target.gz"
+   ],
+   "incr": [
+    "mouth/mouth-trans-forward.target.gz"
+   ]
+  },
+  {
+   "name": "eyes_higher",
+   "label": "Eyes higher",
+   "tip": "",
+   "group": "eyes",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [
+    "eyes/l-eye-trans-down.target.gz",
+    "eyes/r-eye-trans-down.target.gz"
+   ],
+   "incr": [
+    "eyes/l-eye-trans-up.target.gz",
+    "eyes/r-eye-trans-up.target.gz"
+   ]
+  },
+  {
+   "name": "brows_angle",
+   "label": "Brows slanted up",
+   "tip": "",
+   "group": "brows",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [
+    "eyebrows/eyebrows-angle-down.target.gz"
+   ],
+   "incr": [
+    "eyebrows/eyebrows-angle-up.target.gz"
+   ]
+  },
+  {
+   "name": "forehead_taller",
+   "label": "Forehead taller",
+   "tip": "",
+   "group": "forehead",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [
+    "forehead/forehead-scale-vert-decr.target.gz"
+   ],
+   "incr": [
+    "forehead/forehead-scale-vert-incr.target.gz"
+   ]
+  },
+  {
+   "name": "forehead_forward",
+   "label": "Forehead forward",
+   "tip": "",
+   "group": "forehead",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [
+    "forehead/forehead-trans-backward.target.gz"
+   ],
+   "incr": [
+    "forehead/forehead-trans-forward.target.gz"
+   ]
+  },
+  {
+   "name": "temples_wider",
+   "label": "Temples wider",
+   "tip": "",
+   "group": "forehead",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [
+    "forehead/forehead-temple-decr.target.gz"
+   ],
+   "incr": [
+    "forehead/forehead-temple-incr.target.gz"
+   ]
+  },
+  {
+   "name": "ears_higher",
+   "label": "Ears higher",
+   "tip": "",
+   "group": "ears",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [
+    "ears/l-ear-trans-down.target.gz",
+    "ears/r-ear-trans-down.target.gz"
+   ],
+   "incr": [
+    "ears/l-ear-trans-up.target.gz",
+    "ears/r-ear-trans-up.target.gz"
+   ]
+  },
+  {
+   "name": "ears_back",
+   "label": "Ears further back",
+   "tip": "",
+   "group": "ears",
+   "least": -1.0,
+   "most": 1.0,
+   "shown": false,
+   "macro": false,
+   "decr": [
+    "ears/l-ear-trans-forward.target.gz",
+    "ears/r-ear-trans-forward.target.gz"
+   ],
+   "incr": [
+    "ears/l-ear-trans-backward.target.gz",
+    "ears/r-ear-trans-backward.target.gz"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "afro_ponytail_slick_down",
+ "name": "Afro ponytail slicked down",
+ "kind": "scalp",
+ "tags": {
+  "gender": "women",
+  "length": "medium",
+  "texture": "coily",
+  "form": "ponytail",
+  "words": []
+ },
+ "source": {
+  "url": "http://files.makehumancommunity.org/sites/default/files/clothes/8124/1743833560/Afro_Ponytail_-_Slick_Down.mhclo",
+  "author": "WojackOWL",
+  "licence": "CC-BY",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "original_file": "Afro_Ponytail_-_Slick_Down.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 6439,
+  "triangles": 9738
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.1035,
+   0.0891,
+   0.0754
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    614,
+    300,
+    108
+   ],
+   "texture_px": 512,
+   "silhouette": 0.7692
+  },
+  "game": {
+   "tris": [
+    2988,
+    1096,
+    300
+   ],
+   "texture_px": 1024,
+   "silhouette": 0.936
+  },
+  "high": {
+   "tris": [
+    9738,
+    3894,
+    300
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

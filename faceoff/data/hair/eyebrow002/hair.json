@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "eyebrow002",
+ "name": "Eyebrow 02",
+ "kind": "brows",
+ "tags": {
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+  "author": "MakeHuman project",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_file": "eyebrow002.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 124,
+  "triangles": 192
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.0549,
+   0.0305,
+   0.0251
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 10,
+ "follows_expressions": true,
+ "lods": {
+  "ps2": {
+   "tris": [
+    192,
+    60,
+    null
+   ],
+   "texture_px": 512,
+   "silhouette": 1.0
+  },
+  "game": {
+   "tris": [
+    192,
+    60,
+    null
+   ],
+   "texture_px": 512,
+   "silhouette": 1.0
+  },
+  "high": {
+   "tris": [
+    192,
+    60,
+    null
+   ],
+   "texture_px": 512,
+   "silhouette": 1.0
+  }
+ }
+}

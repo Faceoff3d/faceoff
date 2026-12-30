@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "elvs_katherine_hair",
+ "name": "Katherine",
+ "kind": "scalp",
+ "tags": {
+  "gender": "women",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/hair02.html",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "original_file": "elvs_katherine_hair.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 3369,
+  "triangles": 5041
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.6244,
+   0.4103,
+   0.3751
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    790,
+    295,
+    92
+   ],
+   "texture_px": 512,
+   "silhouette": 0.7347
+  },
+  "game": {
+   "tris": [
+    2987,
+    1170,
+    232
+   ],
+   "texture_px": 1024,
+   "silhouette": 0.9853
+  },
+  "high": {
+   "tris": [
+    5041,
+    2015,
+    500
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "punkduck_alpha7_long2",
+ "name": "Long 2 (alpha 7)",
+ "kind": "scalp",
+ "tags": {
+  "gender": "any",
+  "length": "long",
+  "texture": "straight",
+  "form": "none",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/hair03.html",
+  "author": "punkduck",
+  "licence": "CC-BY",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "original_file": "punkduck_alpha7_long2.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 1988,
+  "triangles": 3596
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.125,
+   0.1012,
+   0.095
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    800,
+    300,
+    100
+   ],
+   "texture_px": 512,
+   "silhouette": 0.8931
+  },
+  "game": {
+   "tris": [
+    2996,
+    1194,
+    256
+   ],
+   "texture_px": 1024,
+   "silhouette": 0.9992
+  },
+  "high": {
+   "tris": [
+    3596,
+    1434,
+    560
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

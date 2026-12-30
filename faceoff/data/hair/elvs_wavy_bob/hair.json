@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "elvs_wavy_bob",
+ "name": "Wavy bob",
+ "kind": "scalp",
+ "tags": {
+  "gender": "women",
+  "length": "short",
+  "texture": "wavy",
+  "form": "bob",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/hair02.html",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "original_file": "elvs_wavy_bob.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 3606,
+  "triangles": 4288
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.1144,
+   0.1119,
+   0.1138
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    797,
+    294,
+    114
+   ],
+   "texture_px": 512,
+   "silhouette": 0.9052
+  },
+  "game": {
+   "tris": [
+    2999,
+    1199,
+    276
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  },
+  "high": {
+   "tris": [
+    4288,
+    1714,
+    390
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

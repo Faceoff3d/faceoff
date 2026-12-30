@@ -1,0 +1,23 @@
+schema_version = "1.0.0"
+
+id = "faceoff"
+version = "1.0.0"
+name = "Face-Off Character Creator"
+tagline = "Fit a head mesh to photos with pins and bake its texture"
+maintainer = "Gamal Sheridan <132480175+Donny1jay@users.noreply.github.com>"
+website = "https://faceoff3d.github.io"
+type = "add-on"
+
+blender_version_min = "5.0.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Gamal Sheridan"]
+tags = ["Mesh", "Animation", "Material", "Game Engine"]
+# Windows x64 only: all testing is there (P11-04, owner question Q4b, recommended answer taken)
+platforms = ["windows-x64"]
+
+[permissions]
+files = "Read photos, write sessions, check pictures and textures"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc", "/.git/"]

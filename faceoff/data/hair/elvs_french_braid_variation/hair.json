@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "elvs_french_braid_variation",
+ "name": "French braid",
+ "kind": "scalp",
+ "tags": {
+  "gender": "women",
+  "length": "long",
+  "texture": "straight",
+  "form": "braids",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/hair01.html",
+  "author": "Elvaerwyn",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_file": "elvs_french_braid_variation.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 6452,
+  "triangles": 8152
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.0788,
+   0.066,
+   0.0683
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    800,
+    298,
+    114
+   ],
+   "texture_px": 512,
+   "silhouette": 0.7915
+  },
+  "game": {
+   "tris": [
+    2906,
+    1200,
+    280
+   ],
+   "texture_px": 1024,
+   "silhouette": 0.9807
+  },
+  "high": {
+   "tris": [
+    8152,
+    3104,
+    388
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

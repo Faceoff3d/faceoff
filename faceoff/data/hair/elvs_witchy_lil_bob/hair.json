@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "elvs_witchy_lil_bob",
+ "name": "Fringe bob",
+ "kind": "scalp",
+ "tags": {
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "bob",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/hair02.html",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "original_file": "elvs_witchy_lil_bob.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 1349,
+  "triangles": 1513
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.7089,
+   0.4735,
+   0.2635
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    779,
+    300,
+    92
+   ],
+   "texture_px": 512,
+   "silhouette": 0.9764
+  },
+  "game": {
+   "tris": [
+    1513,
+    604,
+    232
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  },
+  "high": {
+   "tris": [
+    1513,
+    604,
+    494
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

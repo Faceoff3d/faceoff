@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "punkduck_alpha7_curly2",
+ "name": "Curly 2 (alpha 7)",
+ "kind": "scalp",
+ "tags": {
+  "gender": "any",
+  "length": "medium",
+  "texture": "curly",
+  "form": "none",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/hair03.html",
+  "author": "punkduck",
+  "licence": "CC-BY",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "original_file": "punkduck_alpha7_curly2.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 3266,
+  "triangles": 6026
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.1461,
+   0.1432,
+   0.1377
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    792,
+    298,
+    92
+   ],
+   "texture_px": 512,
+   "silhouette": 0.8535
+  },
+  "game": {
+   "tris": [
+    2964,
+    1194,
+    240
+   ],
+   "texture_px": 1024,
+   "silhouette": 0.993
+  },
+  "high": {
+   "tris": [
+    6026,
+    2168,
+    512
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

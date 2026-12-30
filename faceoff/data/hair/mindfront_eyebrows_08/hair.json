@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "mindfront_eyebrows_08",
+ "name": "Mindfront brows 08",
+ "kind": "brows",
+ "tags": {
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/eyebrows01.html",
+  "author": "Mindfront",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_file": "mindfront_eyebrows_08.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 17748,
+  "triangles": 28716
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.16,
+   0.11,
+   0.08
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 10,
+ "follows_expressions": true,
+ "lods": {
+  "ps2": {
+   "tris": [
+    192,
+    72,
+    null
+   ],
+   "texture_px": 8,
+   "silhouette": 0.1976
+  },
+  "game": {
+   "tris": [
+    738,
+    294,
+    null
+   ],
+   "texture_px": 8,
+   "silhouette": 0.5631
+  },
+  "high": {
+   "tris": [
+    28716,
+    1488,
+    null
+   ],
+   "texture_px": 8,
+   "silhouette": 1.0
+  }
+ }
+}

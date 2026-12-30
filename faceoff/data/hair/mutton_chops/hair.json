@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "mutton_chops",
+ "name": "Mutton chops",
+ "kind": "beard",
+ "tags": {
+  "gender": "men",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "words": []
+ },
+ "source": {
+  "url": "http://files.makehumancommunity.org/sites/default/files/clothes/8124/569627326/Mutton_Chops.mhclo",
+  "author": "WojackOWL",
+  "licence": "CC-BY",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "original_file": "Mutton_Chops.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 20120,
+  "triangles": 10060
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.16,
+   0.11,
+   0.08
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 20,
+ "follows_expressions": true,
+ "lods": {
+  "ps2": {
+   "tris": [
+    480,
+    180,
+    70
+   ],
+   "texture_px": 8,
+   "silhouette": 0.8772
+  },
+  "game": {
+   "tris": [
+    1800,
+    720,
+    136
+   ],
+   "texture_px": 8,
+   "silhouette": 0.9842
+  },
+  "high": {
+   "tris": [
+    10060,
+    3600,
+    200
+   ],
+   "texture_px": 8,
+   "silhouette": 1.0
+  }
+ }
+}

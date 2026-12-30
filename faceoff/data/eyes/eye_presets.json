@@ -1,0 +1,15 @@
+{
+ "_about": "Face-Off eye colours (P9-03). Colours are sRGB 0 to 255; ring is the darkness of the limbal ring (0 to 1); pupil_mm the pupil's width; sclera one of clear, warm, tired. order lists the natural colours as the panel shows them; effects is a separate row for unnatural colours (none yet).",
+ "order": ["dark_brown", "brown", "hazel", "amber", "green", "blue_green", "blue", "grey"],
+ "effects": [],
+ "presets": {
+  "dark_brown": {"label": "Dark brown", "inner": [70, 42, 26], "outer": [36, 21, 13], "ring": 0.6, "ring_width": 0.12, "pupil_mm": 4.0, "sclera": "clear"},
+  "brown": {"label": "Brown", "inner": [92, 58, 36], "outer": [54, 33, 20], "ring": 0.6, "ring_width": 0.12, "pupil_mm": 4.0, "sclera": "clear"},
+  "hazel": {"label": "Hazel", "inner": [140, 100, 50], "outer": [90, 100, 60], "ring": 0.6, "ring_width": 0.12, "pupil_mm": 4.0, "sclera": "clear"},
+  "amber": {"label": "Amber", "inner": [170, 115, 45], "outer": [130, 80, 30], "ring": 0.55, "ring_width": 0.12, "pupil_mm": 4.0, "sclera": "clear"},
+  "green": {"label": "Green", "inner": [120, 130, 70], "outer": [70, 100, 60], "ring": 0.65, "ring_width": 0.12, "pupil_mm": 4.0, "sclera": "clear"},
+  "blue_green": {"label": "Blue-green", "inner": [110, 140, 125], "outer": [60, 105, 110], "ring": 0.7, "ring_width": 0.12, "pupil_mm": 4.0, "sclera": "clear"},
+  "blue": {"label": "Blue", "inner": [130, 160, 185], "outer": [70, 105, 145], "ring": 0.75, "ring_width": 0.12, "pupil_mm": 4.0, "sclera": "clear"},
+  "grey": {"label": "Grey", "inner": [150, 158, 160], "outer": [100, 112, 120], "ring": 0.7, "ring_width": 0.12, "pupil_mm": 4.0, "sclera": "clear"}
+ }
+}

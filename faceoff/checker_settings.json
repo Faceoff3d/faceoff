@@ -1,0 +1,64 @@
+{
+ "_about": "Thresholds for the photo checker (faceoff/checker.py). Edit a number here to make the checker stricter or looser; nothing else needs changing. 'warn' shows a warning, 'fail' shows a cross. Measured on Desktop/assets (one man, six face photos) and calibrated on 2 December 2026.",
+ "sharpness": {
+  "_doc": "Variance of the Laplacian on the face box scaled to 256 px tall, divided by its brightness squared (against 128). The six sharp face photos in Desktop/assets measure about 150 to 280; the same front photo blurred by 1, 2 and 3 px measures about 65, 18 and 8.",
+  "warn_below": 100, "fail_below": 30, "crop_height": 256
+ },
+ "face_px": {
+  "_doc": "Forehead to chin in pixels, on the photo as it is. Below about 300 the texture comes out soft; MediaPipe often loses the face under 100.",
+  "warn_below": 400, "fail_below": 200
+ },
+ "photo_size": {
+  "_doc": "Shorter side of the whole photo in pixels.",
+  "warn_below": 512, "fail_below": 256
+ },
+ "exposure": {
+  "_doc": "Measured on face skin only (eyes, brows and mouth left out). Pixel values are 0 to 255.",
+  "clipped_level": 250, "clipped_warn_pct": 3.0, "clipped_fail_pct": 15.0,
+  "crushed_level": 8, "crushed_warn_pct": 10.0, "crushed_fail_pct": 35.0,
+  "dark_warn_below": 60, "dark_fail_below": 40,
+  "bright_warn_above": 200, "bright_fail_above": 225
+ },
+ "side_light": {
+  "_doc": "Brighter half of the face divided by the darker half, on faces turned less than max_yaw degrees. Harsh side light leaves one cheek in shadow.",
+  "warn_above": 1.6, "fail_above": 2.5, "max_yaw": 25
+ },
+ "forehead": {
+  "_doc": "A rough check for a hood, hat or fringe without skin masks: the forehead's brightness divided by the cheeks'. Only on faces turned less than max_yaw degrees.",
+  "warn_below": 0.85, "fail_below": 0.5, "max_yaw": 30,
+  "bands": 4, "drop_warn_below": 0.7, "drop_fail_below": 0.45,
+  "_bands": "The forehead from the brows to the top of the face outline is cut into this many bands. The darkest band (against the cheeks) uses warn_below and fail_below; the top band against the brightest of the others uses drop_warn_below and drop_fail_below, which catches a dark band over the upper forehead that leaves the lower forehead bare. Bare foreheads measured 0.84 or more; a grey band 110, 60 and 20 on the upper forehead measured 0.55, 0.30 and 0.10."
+ },
+ "roll": {
+  "_doc": "How far the picture is turned in its own plane (0 upright), from the forehead-to-chin line. At or above side_above degrees either way, the photo lies on its side or upside down and its angle is not counted.",
+  "side_above": 60
+ },
+ "dark_surround": {
+  "_doc": "Share of dark pixels (below luma_below) in a strip beside each cheek, outside the face; both sides at or above min_share counts as a hood, hat or dark backdrop. The six face photos in Desktop/assets measure 0 on at least one side; a hood pulled up measured 0.85.",
+  "luma_below": 60, "min_share": 0.6
+ },
+ "expression": {
+  "_doc": "Smile or open-mouth score from MediaPipe, 0 to 1. Photos above this should be marked as expression photos.",
+  "warn_above": 0.3
+ },
+ "second_face": {
+  "_doc": "Another face this much as tall as the main one (0 to 1) counts as a second person in the photo.",
+  "min_relative_size": 0.4
+ },
+ "angles": {
+  "_doc": "Head turn in degrees worked out from the face points. Front below front_max; three-quarter up to profile_min; profile from there on.",
+  "front_max": 15, "profile_min": 60
+ },
+ "duplicates": {
+  "_doc": "Share of differing bits in a 256-bit picture fingerprint below which two photos count as the same picture.",
+  "max_difference": 0.06
+ },
+ "back_view": {
+  "_doc": "A photo with no face is called a back view when its middle top is mostly dark hair, little of it is skin coloured and it is not much taller than wide (max_aspect: a full-length photo is not a back view).",
+  "min_hair_share": 0.30, "max_skin_share": 0.25, "hair_luma_below": 70, "max_aspect": 1.5
+ },
+ "complete_set": {
+  "_doc": "What counts as a complete set of photos. The back view is optional.",
+  "need": {"front": 1, "three_quarter_left": 1, "three_quarter_right": 1, "profile_left": 1, "profile_right": 1}
+ }
+}

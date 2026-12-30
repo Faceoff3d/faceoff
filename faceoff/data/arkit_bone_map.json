@@ -1,0 +1,147 @@
+{
+ "version": 1,
+ "heads": {
+  "male": {
+   "jaw": {
+    "jawOpen": {
+     "turn": [
+      0.422724,
+      0.0,
+      0.0
+     ],
+     "move": [
+      0.0,
+      -0.010978,
+      0.003978
+     ]
+    },
+    "jawLeft": {
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "move": [
+      0.006341,
+      -0.004189,
+      -0.000698
+     ]
+    },
+    "jawRight": {
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "move": [
+      -0.006341,
+      -0.004189,
+      -0.000698
+     ]
+    },
+    "jawForward": {
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "move": [
+      0.0,
+      -0.008149,
+      -0.001396
+     ]
+    }
+   },
+   "lids": {
+    "eyelid_upper_l": -0.872661,
+    "eyelid_upper_r": -0.877777,
+    "eyelid_lower_l": -0.018016,
+    "eyelid_lower_r": -0.018014
+   },
+   "eyes": {
+    "in_deg": 29.0,
+    "out_deg": 28.5,
+    "up_deg": 14.0,
+    "down_deg": 23.4
+   },
+   "residual_mm": {
+    "jawOpen": 1.181,
+    "jawLeft": 0.464,
+    "jawRight": 0.464,
+    "jawForward": 0.335
+   },
+   "jaw_vertices": 41
+  },
+  "female": {
+   "jaw": {
+    "jawOpen": {
+     "turn": [
+      0.503769,
+      0.0,
+      0.0
+     ],
+     "move": [
+      0.0,
+      -0.011655,
+      0.003666
+     ]
+    },
+    "jawLeft": {
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "move": [
+      0.006341,
+      -0.004189,
+      -0.000698
+     ]
+    },
+    "jawRight": {
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "move": [
+      -0.006341,
+      -0.004189,
+      -0.000698
+     ]
+    },
+    "jawForward": {
+     "turn": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "move": [
+      0.0,
+      -0.008149,
+      -0.001396
+     ]
+    }
+   },
+   "lids": {
+    "eyelid_upper_l": -0.834229,
+    "eyelid_upper_r": -0.83423,
+    "eyelid_lower_l": -0.010297,
+    "eyelid_lower_r": -0.010295
+   },
+   "eyes": {
+    "in_deg": 29.0,
+    "out_deg": 28.5,
+    "up_deg": 14.0,
+    "down_deg": 23.4
+   },
+   "residual_mm": {
+    "jawOpen": 0.735,
+    "jawLeft": 0.464,
+    "jawRight": 0.464,
+    "jawForward": 0.335
+   },
+   "jaw_vertices": 41
+  }
+ }
+}

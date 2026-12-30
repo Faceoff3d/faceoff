@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "two_braided_cornrows_female",
+ "name": "Two cornrows (female)",
+ "kind": "scalp",
+ "tags": {
+  "gender": "women",
+  "length": "long",
+  "texture": "coily",
+  "form": "cornrows",
+  "words": []
+ },
+ "source": {
+  "url": "http://files.makehumancommunity.org/sites/default/files/clothes/8124/1262973959/Two_Braided_Cornrows_Female.mhclo",
+  "author": "WojackOWL",
+  "licence": "CC-BY",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "original_file": "Two_Braided_Cornrows_Female.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 15426,
+  "triangles": 28992
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.0944,
+   0.0823,
+   0.0758
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    794,
+    292,
+    102
+   ],
+   "texture_px": 512,
+   "silhouette": 0.653
+  },
+  "game": {
+   "tris": [
+    2972,
+    1192,
+    290
+   ],
+   "texture_px": 1024,
+   "silhouette": 0.9028
+  },
+  "high": {
+   "tris": [
+    28992,
+    5898,
+    290
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

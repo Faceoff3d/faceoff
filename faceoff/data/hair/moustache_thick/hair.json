@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "moustache_thick",
+ "name": "Thick moustache",
+ "kind": "moustache",
+ "tags": {
+  "gender": "men",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "words": []
+ },
+ "source": {
+  "url": "http://files.makehumancommunity.org/sites/default/files/clothes/8124/496957812/Moustace_Thick.mhclo",
+  "author": "WojackOWL",
+  "licence": "CC-BY",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "original_file": "Moustace_Thick.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 6942,
+  "triangles": 3472
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.1233,
+   0.1038,
+   0.0967
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 20,
+ "follows_expressions": true,
+ "lods": {
+  "ps2": {
+   "tris": [
+    120,
+    44,
+    16
+   ],
+   "texture_px": 512,
+   "silhouette": 0.5685
+  },
+  "game": {
+   "tris": [
+    450,
+    180,
+    36
+   ],
+   "texture_px": 1024,
+   "silhouette": 0.9389
+  },
+  "high": {
+   "tris": [
+    3472,
+    900,
+    36
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

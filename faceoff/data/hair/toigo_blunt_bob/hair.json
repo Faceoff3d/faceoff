@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "toigo_blunt_bob",
+ "name": "Blunt bob",
+ "kind": "scalp",
+ "tags": {
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "bob",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/hair01.html",
+  "author": "MargaretToigo",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_file": "toigo_blunt_bob.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 1510,
+  "triangles": 2858
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.7074,
+   0.5104,
+   0.3904
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    774,
+    298,
+    116
+   ],
+   "texture_px": 512,
+   "silhouette": 0.7274
+  },
+  "game": {
+   "tris": [
+    2858,
+    1136,
+    290
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  },
+  "high": {
+   "tris": [
+    2858,
+    1136,
+    412
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

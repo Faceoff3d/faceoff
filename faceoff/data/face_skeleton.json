@@ -1,0 +1,153 @@
+{
+ "version": 1,
+ "tiers": [
+  "basic",
+  "basic_eyelids"
+ ],
+ "bones": [
+  {
+   "name": "neck_01",
+   "parent": null,
+   "tier": "basic",
+   "deform": true,
+   "head_rule": "mpfb_joint:joint-neck",
+   "tail_rule": "mpfb_joint:joint-head",
+   "roll_rule": "x_to_character_left",
+   "mirror_of": null,
+   "aliases": {
+    "godot": "Neck",
+    "mixamo": "mixamorig:Neck",
+    "mpfb_default": "neck01",
+    "unreal": "neck_01"
+   }
+  },
+  {
+   "name": "head",
+   "parent": "neck_01",
+   "tier": "basic",
+   "deform": true,
+   "head_rule": "mpfb_joint:joint-head",
+   "tail_rule": "mpfb_joint:joint-head-2",
+   "roll_rule": "x_to_character_left",
+   "mirror_of": null,
+   "aliases": {
+    "godot": "Head",
+    "mixamo": "mixamorig:Head",
+    "mpfb_default": "head",
+    "unreal": "head"
+   }
+  },
+  {
+   "name": "jaw",
+   "parent": "head",
+   "tier": "basic",
+   "deform": true,
+   "head_rule": "mpfb_joint:joint-mouth",
+   "tail_rule": "mpfb_vertices:991",
+   "roll_rule": "x_to_character_left",
+   "mirror_of": null,
+   "aliases": {
+    "godot": "Jaw",
+    "mixamo": "mixamorig:Jaw",
+    "mpfb_default": "jaw",
+    "unreal": "jaw"
+   }
+  },
+  {
+   "name": "eye_l",
+   "parent": "head",
+   "tier": "basic",
+   "deform": true,
+   "head_rule": "eye_centre:L",
+   "tail_rule": "offset:0,-0.02,0",
+   "roll_rule": "x_to_character_left",
+   "mirror_of": "eye_r",
+   "aliases": {
+    "godot": "LeftEye",
+    "mixamo": "mixamorig:LeftEye",
+    "mpfb_default": "eye.L",
+    "unreal": "eye_l"
+   }
+  },
+  {
+   "name": "eye_r",
+   "parent": "head",
+   "tier": "basic",
+   "deform": true,
+   "head_rule": "eye_centre:R",
+   "tail_rule": "offset:0,-0.02,0",
+   "roll_rule": "x_to_character_left",
+   "mirror_of": "eye_l",
+   "aliases": {
+    "godot": "RightEye",
+    "mixamo": "mixamorig:RightEye",
+    "mpfb_default": "eye.R",
+    "unreal": "eye_r"
+   }
+  },
+  {
+   "name": "eyelid_upper_l",
+   "parent": "head",
+   "tier": "basic_eyelids",
+   "deform": true,
+   "head_rule": "eye_centre:L",
+   "tail_rule": "mpfb_joint:joint-l-upperlid",
+   "roll_rule": "x_to_character_left",
+   "mirror_of": "eyelid_upper_r",
+   "aliases": {
+    "godot": null,
+    "mixamo": "mixamorig:LeftOrbicularisTop",
+    "mpfb_default": "orbicularis03.L",
+    "unreal": "eyelid_upper_l"
+   }
+  },
+  {
+   "name": "eyelid_upper_r",
+   "parent": "head",
+   "tier": "basic_eyelids",
+   "deform": true,
+   "head_rule": "eye_centre:R",
+   "tail_rule": "mpfb_joint:joint-r-upperlid",
+   "roll_rule": "x_to_character_left",
+   "mirror_of": "eyelid_upper_l",
+   "aliases": {
+    "godot": null,
+    "mixamo": "mixamorig:RightOrbicularisTop",
+    "mpfb_default": "orbicularis03.R",
+    "unreal": "eyelid_upper_r"
+   }
+  },
+  {
+   "name": "eyelid_lower_l",
+   "parent": "head",
+   "tier": "basic_eyelids",
+   "deform": true,
+   "head_rule": "eye_centre:L",
+   "tail_rule": "mpfb_joint:joint-l-lowerlid",
+   "roll_rule": "x_to_character_left",
+   "mirror_of": "eyelid_lower_r",
+   "aliases": {
+    "godot": null,
+    "mixamo": "mixamorig:LeftOrbicularisBottom",
+    "mpfb_default": "orbicularis04.L",
+    "unreal": "eyelid_lower_l"
+   }
+  },
+  {
+   "name": "eyelid_lower_r",
+   "parent": "head",
+   "tier": "basic_eyelids",
+   "deform": true,
+   "head_rule": "eye_centre:R",
+   "tail_rule": "mpfb_joint:joint-r-lowerlid",
+   "roll_rule": "x_to_character_left",
+   "mirror_of": "eyelid_lower_l",
+   "aliases": {
+    "godot": null,
+    "mixamo": "mixamorig:RightOrbicularisBottom",
+    "mpfb_default": "orbicularis04.R",
+    "unreal": "eyelid_lower_r"
+   }
+  }
+ ]
+}

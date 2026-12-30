@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "toigo_curled_under_bob",
+ "name": "Curled-under bob",
+ "kind": "scalp",
+ "tags": {
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "bob",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/hair01.html",
+  "author": "MargaretToigo",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_file": "toigo_curled_under_bob.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 1507,
+  "triangles": 2852
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.5508,
+   0.3392,
+   0.2106
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    786,
+    298,
+    108
+   ],
+   "texture_px": 512,
+   "silhouette": 0.7428
+  },
+  "game": {
+   "tris": [
+    2852,
+    1136,
+    284
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  },
+  "high": {
+   "tris": [
+    2852,
+    1136,
+    390
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

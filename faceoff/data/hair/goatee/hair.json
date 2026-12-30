@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "goatee",
+ "name": "Goatee",
+ "kind": "beard",
+ "tags": {
+  "gender": "men",
+  "length": "short",
+  "texture": "straight",
+  "form": "none",
+  "words": []
+ },
+ "source": {
+  "url": "http://files.makehumancommunity.org/sites/default/files/clothes/8124/1093366682/Goatee.mhclo",
+  "author": "WojackOWL",
+  "licence": "CC-BY",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "original_file": "Goatee.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 828,
+  "triangles": 414
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.1233,
+   0.1038,
+   0.0967
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 20,
+ "follows_expressions": true,
+ "lods": {
+  "ps2": {
+   "tris": [
+    414,
+    164,
+    56
+   ],
+   "texture_px": 512,
+   "silhouette": 1.0
+  },
+  "game": {
+   "tris": [
+    414,
+    164,
+    80
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  },
+  "high": {
+   "tris": [
+    414,
+    164,
+    80
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

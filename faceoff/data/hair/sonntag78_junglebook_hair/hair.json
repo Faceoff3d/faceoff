@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "sonntag78_junglebook_hair",
+ "name": "Bowl cut",
+ "kind": "scalp",
+ "tags": {
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/hair01.html",
+  "author": "sonntag78",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_file": "sonntag78_junglebook_hair.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 4885,
+  "triangles": 8576
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.1003,
+   0.0892,
+   0.0849
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    796,
+    294,
+    92
+   ],
+   "texture_px": 512,
+   "silhouette": 0.7068
+  },
+  "game": {
+   "tris": [
+    2960,
+    1192,
+    224
+   ],
+   "texture_px": 1024,
+   "silhouette": 0.9627
+  },
+  "high": {
+   "tris": [
+    8576,
+    3414,
+    488
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

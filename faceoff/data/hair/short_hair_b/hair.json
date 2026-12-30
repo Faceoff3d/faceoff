@@ -1,0 +1,82 @@
+{
+ "format": 1,
+ "id": "short_hair_b",
+ "name": "Short hair B",
+ "kind": "scalp",
+ "tags": {
+  "gender": "any",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "words": [
+   "curtains",
+   "curtain",
+   "bangs",
+   "middle",
+   "part"
+  ]
+ },
+ "source": {
+  "url": "http://files.makehumancommunity.org/sites/default/files/clothes/8124/1357272832/Short_Hair_B.mhclo",
+  "author": "WojackOWL",
+  "licence": "CC-BY",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "original_file": "Short_Hair_B.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 8616,
+  "triangles": 10544
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.7912,
+   0.7912,
+   0.7912
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    796,
+    298,
+    98
+   ],
+   "texture_px": 512,
+   "silhouette": 0.7695
+  },
+  "game": {
+   "tris": [
+    2992,
+    1192,
+    262
+   ],
+   "texture_px": 1024,
+   "silhouette": 0.9767
+  },
+  "high": {
+   "tris": [
+    10544,
+    4204,
+    372
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

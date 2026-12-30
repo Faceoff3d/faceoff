@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "elvs_unkempt_french_braid",
+ "name": "Unkempt French braid",
+ "kind": "scalp",
+ "tags": {
+  "gender": "women",
+  "length": "long",
+  "texture": "straight",
+  "form": "braids",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/hair01.html",
+  "author": "Elvaerwyn",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_file": "elvs_unkempt_french_braid.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 6506,
+  "triangles": 8200
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.2005,
+   0.0931,
+   0.0415
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    800,
+    300,
+    84
+   ],
+   "texture_px": 512,
+   "silhouette": 0.7853
+  },
+  "game": {
+   "tris": [
+    2958,
+    1188,
+    200
+   ],
+   "texture_px": 1024,
+   "silhouette": 0.9819
+  },
+  "high": {
+   "tris": [
+    8200,
+    3156,
+    416
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

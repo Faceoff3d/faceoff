@@ -1,0 +1,80 @@
+{
+ "format": 1,
+ "id": "short04",
+ "name": "Short 04",
+ "kind": "scalp",
+ "tags": {
+  "gender": "men",
+  "length": "short",
+  "texture": "straight",
+  "form": "none",
+  "words": [
+   "slick",
+   "back",
+   "combed"
+  ]
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+  "author": "MakeHuman project",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_file": "short04.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 865,
+  "triangles": 1050
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.1398,
+   0.1413,
+   0.1415
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    788,
+    300,
+    120
+   ],
+   "texture_px": 512,
+   "silhouette": 0.9973
+  },
+  "game": {
+   "tris": [
+    1050,
+    412,
+    248
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  },
+  "high": {
+   "tris": [
+    1050,
+    412,
+    336
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

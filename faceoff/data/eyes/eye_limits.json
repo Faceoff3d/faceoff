@@ -1,0 +1,6 @@
+{
+ "_about": "Face-Off eye look limits (P9-04), degrees. in/out/down/up: how far an eye may turn. key_*: the turn that one unit of the matching ARKit eyeLook key stands for on the default heads (measured). min_target_m: a look target is never treated as nearer than this.",
+ "in": 30.0, "out": 30.0, "down": 25.0, "up": 20.0,
+ "key_in": 29.0, "key_out": 28.5, "key_down": 23.4, "key_up": 14.0,
+ "min_target_m": 0.15
+}

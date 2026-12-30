@@ -1,0 +1,80 @@
+{
+ "format": 1,
+ "id": "low_taper_fade_v2",
+ "name": "Low taper fade V2",
+ "kind": "scalp",
+ "tags": {
+  "gender": "men",
+  "length": "buzz",
+  "texture": "coily",
+  "form": "fade",
+  "words": [
+   "high",
+   "flat",
+   "top"
+  ]
+ },
+ "source": {
+  "url": "http://files.makehumancommunity.org/sites/default/files/clothes/8124/2017155603/Low_Taper_Fade_V2.mhclo",
+  "author": "WojackOWL",
+  "licence": "CC-BY",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "original_file": "Low_Taper_Fade_V2.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 1631,
+  "triangles": 3096
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.1082,
+   0.1082,
+   0.1082
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    760,
+    294,
+    100
+   ],
+   "texture_px": 512,
+   "silhouette": 0.7947
+  },
+  "game": {
+   "tris": [
+    3000,
+    1176,
+    296
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  },
+  "high": {
+   "tris": [
+    3096,
+    1210,
+    296
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

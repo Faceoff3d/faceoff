@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "cortu_straight_bangs",
+ "name": "Straight with bangs",
+ "kind": "scalp",
+ "tags": {
+  "gender": "women",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/hair01.html",
+  "author": "Cortu",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_file": "cortu_straight_bangs.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 848,
+  "triangles": 1128
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.1836,
+   0.1498,
+   0.2276
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    796,
+    296,
+    92
+   ],
+   "texture_px": 512,
+   "silhouette": 0.9784
+  },
+  "game": {
+   "tris": [
+    1128,
+    448,
+    212
+   ],
+   "texture_px": 512,
+   "silhouette": 1.0
+  },
+  "high": {
+   "tris": [
+    1128,
+    448,
+    440
+   ],
+   "texture_px": 512,
+   "silhouette": 1.0
+  }
+ }
+}

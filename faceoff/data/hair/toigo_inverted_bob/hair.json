@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "toigo_inverted_bob",
+ "name": "Inverted bob",
+ "kind": "scalp",
+ "tags": {
+  "gender": "women",
+  "length": "short",
+  "texture": "straight",
+  "form": "bob",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/hair01.html",
+  "author": "MargaretToigo",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_file": "toigo_inverted_bob.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 1509,
+  "triangles": 2856
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.8472,
+   0.7492,
+   0.4426
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    776,
+    284,
+    116
+   ],
+   "texture_px": 512,
+   "silhouette": 0.7043
+  },
+  "game": {
+   "tris": [
+    2856,
+    1112,
+    204
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  },
+  "high": {
+   "tris": [
+    2856,
+    1112,
+    422
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

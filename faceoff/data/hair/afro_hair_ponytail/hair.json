@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "afro_hair_ponytail",
+ "name": "Afro ponytail",
+ "kind": "scalp",
+ "tags": {
+  "gender": "women",
+  "length": "medium",
+  "texture": "coily",
+  "form": "ponytail",
+  "words": []
+ },
+ "source": {
+  "url": "http://files.makehumancommunity.org/sites/default/files/clothes/8124/1537051405/AfroPonytail.mhclo",
+  "author": "WojackOWL",
+  "licence": "CC-BY",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "original_file": "AfroPonytail.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 11972,
+  "triangles": 14200
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.0753,
+   0.0201,
+   0.0137
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    800,
+    300,
+    94
+   ],
+   "texture_px": 512,
+   "silhouette": 0.8673
+  },
+  "game": {
+   "tris": [
+    2990,
+    1196,
+    238
+   ],
+   "texture_px": 1024,
+   "silhouette": 0.9913
+  },
+  "high": {
+   "tris": [
+    14200,
+    5666,
+    342
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

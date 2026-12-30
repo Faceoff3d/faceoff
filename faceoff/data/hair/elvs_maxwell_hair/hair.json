@@ -1,0 +1,79 @@
+{
+ "format": 1,
+ "id": "elvs_maxwell_hair",
+ "name": "Maxwell",
+ "kind": "scalp",
+ "tags": {
+  "gender": "any",
+  "length": "short",
+  "texture": "wavy",
+  "form": "none",
+  "words": [
+   "quiff",
+   "spiky"
+  ]
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/hair02.html",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "original_file": "elvs_maxwell_hair.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 765,
+  "triangles": 1468
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.4754,
+   0.0292,
+   0.0239
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    786,
+    276,
+    92
+   ],
+   "texture_px": 512,
+   "silhouette": 0.8959
+  },
+  "game": {
+   "tris": [
+    1468,
+    585,
+    230
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  },
+  "high": {
+   "tris": [
+    1468,
+    585,
+    316
+   ],
+   "texture_px": 1024,
+   "silhouette": 1.0
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "id": "cortu_shaggy_green_hair",
+ "name": "Shaggy long",
+ "kind": "scalp",
+ "tags": {
+  "gender": "women",
+  "length": "medium",
+  "texture": "straight",
+  "form": "none",
+  "words": []
+ },
+ "source": {
+  "url": "https://static.makehumancommunity.org/assets/assetpacks/hair01.html",
+  "author": "Cortu",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_file": "cortu_shaggy_green_hair.mhclo",
+  "retrieved": "2026-12-02"
+ },
+ "geometry": {
+  "type": "mesh",
+  "vertices": 968,
+  "triangles": 1284
+ },
+ "material": {
+  "diffuse": "textures/diffuse.png",
+  "strand": "textures/strand.png",
+  "normal": null,
+  "alpha_mode": "clip",
+  "alpha_cutoff": 0.5,
+  "default_colour": [
+   0.0723,
+   0.1417,
+   0.1424
+  ]
+ },
+ "fit": {
+  "bind": {
+   "male": "bind_male.npz",
+   "female": "bind_female.npz"
+  },
+  "clearance_mm": 1.5
+ },
+ "layer": 30,
+ "follows_expressions": false,
+ "lods": {
+  "ps2": {
+   "tris": [
+    792,
+    294,
+    100
+   ],
+   "texture_px": 512,
+   "silhouette": 0.9725
+  },
+  "game": {
+   "tris": [
+    1284,
+    512,
+    236
+   ],
+   "texture_px": 512,
+   "silhouette": 1.0
+  },
+  "high": {
+   "tris": [
+    1284,
+    512,
+    454
+   ],
+   "texture_px": 512,
+   "silhouette": 1.0
+  }
+ }
+}
