@@ -1,6 +1,6 @@
 # Security
 
-To report a security problem, use **Report a vulnerability** on this repository's Security tab. The report is
-private. Please do not put the details in a public issue.
+To report a security problem, open an issue that says only that you have a security report, without the details,
+and ask for a private way to send it. Issues are public.
 
 Only the newest release is fixed.
